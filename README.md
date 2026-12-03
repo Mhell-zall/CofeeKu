@@ -13,7 +13,7 @@
 
 ### Anggota Kelompok
 
-| No. | Nama | NIM |
+| No. | Nama | NPM |
 |---|---|---|
 | 1 | Florencia Irena Nifili Gulo | 2510631250033 |
 | 2 | Imelvi Karnia Zalukhu | 2510631250018 |
