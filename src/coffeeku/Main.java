@@ -11,9 +11,7 @@ public class Main {
     public static void main(String[] args) {
 
         // Data awal makanan
-        manager.tambahMenu(new Makanan(
-                1, "Croissant", 15000, 10,
-                "Keju, Cokelat"));
+        manager.muatMenuDariDatabase();
 
         manager.tambahMenu(new Makanan(
                 2, "Donut", 10000, 15,

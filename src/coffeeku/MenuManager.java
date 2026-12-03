@@ -5,11 +5,13 @@ import java.util.ArrayList;
 public class MenuManager {
 
     private ArrayList<MenuItem> daftarMenu = new ArrayList<>();
-
+    private MenuDAO menuDAO = new MenuDAO();
     // Menambahkan menu
     public void tambahMenu(MenuItem menu) {
+    if (menuDAO.tambahMenu(menu)) {
         daftarMenu.add(menu);
     }
+}
 
     // Membuat ID otomatis
     public int buatIdBaru() {
@@ -67,18 +69,39 @@ public class MenuManager {
     // Menghapus menu
     public boolean hapusMenu(int id) {
 
-        MenuItem menu = cariMenu(id);
+    boolean berhasil = menuDAO.hapusMenu(id);
 
-        if (menu != null) {
-            daftarMenu.remove(menu);
-            return true;
+    if (berhasil) {
+        daftarMenu.removeIf(menu -> menu.getId() == id);
+    }
+
+    return berhasil;
+}
+
+ // Mengedit menu di database
+public boolean editMenu(MenuItem menu) {
+    boolean berhasil = menuDAO.editMenu(menu);
+
+    if (berhasil) {
+        MenuItem lama = cariMenu(menu.getId());
+
+        if (lama != null) {
+            int index = daftarMenu.indexOf(lama);
+            daftarMenu.set(index, menu);
         }
-
-        return false;
     }
 
-    // Mengakses seluruh data menu
-    public ArrayList<MenuItem> getDaftarMenu() {
-        return daftarMenu;
-    }
+    return berhasil;
+}
+
+// Mengakses seluruh data menu
+public ArrayList<MenuItem> getDaftarMenu() {
+    return daftarMenu;
+}
+
+    // Memuat data menu dari database
+public void muatMenuDariDatabase() {
+    daftarMenu.clear();
+    daftarMenu.addAll(menuDAO.getSemuaMenu());
+}
 }

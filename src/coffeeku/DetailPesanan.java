@@ -24,8 +24,11 @@ public class DetailPesanan {
         return jumlah;
     }
 
-    public void tampilkanDetail() {
+    public String getCustomisasi() {
+        return customisasi;
+    }
 
+    public void tampilkanDetail() {
         System.out.printf("%-20s x%-3d Rp%-10.0f %s%n",
                 menu.getNama(),
                 jumlah,
