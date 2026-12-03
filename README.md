@@ -1,73 +1,155 @@
-☕ CoffeeKu – Aplikasi Kasir Kafe
+# ☕ CoffeeKu – Sistem Manajemen Coffee Shop
 
-1. Anggota Kelompok
+## 1. Identitas Kelompok
 
-Project ini dikembangkan oleh:
+| Keterangan | Informasi |
+|---|---|
+| Nama Proyek | CoffeeKu |
+| Tema | Coffee Shop & Modern Cafe |
+| Mata Kuliah | Pemrograman Berorientasi Objek (PBO) |
+| Program Studi | Sistem Informasi |
+| Fakultas | Ilmu Komputer |
+| Universitas | Universitas Singaperbangsa Karawang |
 
-No.| Nama Anggota| NIM
-1.| Florencia Irena Nifili Gulo| 2510631250033
-2.| Imelvi Karnia Zalukhu| 2510631250018
-3.| Nadia Herawati| 2510631250015
+### Anggota Kelompok
 
-2. Tema yang Dipilih
-
-Tema: Sistem
-
-3. Deskripsi Singkat Aplikasi
-
-CoffeeKu merupakan aplikasi desktop berbasis Java yang dirancang untuk membantu proses pengelolaan operasional kafe, khususnya dalam pemesanan menu, transaksi kasir, dan pencetakan struk dalam format PDF.
-
-Aplikasi ini menggunakan database MySQL untuk menyimpan dan mengelola data sehingga proses transaksi dan pengelolaan informasi kafe dapat dilakukan secara lebih terstruktur dan efisien.
-
-4. Kebutuhan Sistem
-
-Berikut merupakan kebutuhan perangkat lunak dan library pendukung untuk menjalankan aplikasi CoffeeKu.
-
-Komponen| Keterangan
-Bahasa Pemrograman| Java
-JDK| JDK 17 / JDK 21
-DBMS| MySQL / MariaDB (XAMPP)
-IDE| Visual Studio Code
-MySQL Connector| "mysql-connector-j-26.10.0.jar"
-PDF Library| "itextpdf-5.5.13.4.jar"
-
-5. Cara Menjalankan Program
-
-Ikuti langkah-langkah berikut untuk menjalankan aplikasi CoffeeKu:
-
-1. Menjalankan XAMPP
-   
-   - Buka aplikasi XAMPP.
-   - Aktifkan service Apache dan MySQL.
-
-2. Menyiapkan Database
-   
-   - Buka phpMyAdmin melalui browser.
-   - Buat database baru.
-   - Impor file ".sql" yang tersedia di dalam folder "/database".
-
-3. Mengatur Koneksi Database
-   
-   - Buka project CoffeeKu melalui Visual Studio Code.
-   - Buka file "Koneksi.java".
-   - Sesuaikan konfigurasi koneksi database jika diperlukan.
-
-4. Menjalankan Aplikasi
-   
-   - Buka folder "/src/coffeeku".
-   - Jalankan file "Main.java".
-   - Alternatifnya, jalankan file ".jar" yang tersedia di folder "/release".
-
-5. Menggunakan Aplikasi
-   
-   - Setelah aplikasi berhasil dijalankan, pengguna dapat menggunakan fitur pemesanan menu, transaksi kasir, dan pencetakan struk PDF.
-
-6. Repository GitHub
-
-Source code aplikasi CoffeeKu dapat diakses melalui repository berikut:
-
-https://github.com/Mhell-zalv/CofeeKu
+| No. | Nama | NIM |
+|---|---|---|
+| 1 | Florencia Irena Nifili Gulo | 2510631250033 |
+| 2 | Imelvi Karnia Zalukhu | 2510631250018 |
+| 3 | Nadia Herawati | 2510631250015 |
 
 ---
 
-CoffeeKu – Aplikasi Kasir Kafe
+## 2. Deskripsi Proyek
+
+CoffeeKu merupakan aplikasi manajemen coffee shop berbasis desktop yang dikembangkan menggunakan bahasa pemrograman Java dengan menerapkan konsep Pemrograman Berorientasi Objek (PBO).
+
+Aplikasi ini dirancang untuk membantu pengelolaan operasional coffee shop, mulai dari pengelolaan data menu, pengaturan stok, proses transaksi penjualan, pembayaran, hingga pencatatan riwayat transaksi.
+
+CoffeeKu menggunakan Java Swing sebagai teknologi antarmuka pengguna, JDBC sebagai penghubung aplikasi dengan database, serta MySQL sebagai sistem pengelolaan basis data.
+
+## 3. Fitur Aplikasi
+
+- **Dashboard:** Menampilkan ringkasan informasi jumlah menu, transaksi, pendapatan, dan stok.
+- **Kelola Menu:** Menambahkan, menampilkan, mengubah, menghapus, dan mencari data menu.
+- **Pengelolaan Stok:** Mengelola dan memperbarui jumlah stok menu.
+- **Transaksi:** Memproses pesanan, menghitung total pembayaran, dan kembalian.
+- **Riwayat Transaksi:** Menampilkan data transaksi yang telah tersimpan.
+
+## 4. Penerapan Konsep Pemrograman Berorientasi Objek
+
+Aplikasi CoffeeKu menerapkan empat prinsip utama Pemrograman Berorientasi Objek (PBO):
+
+1. **Encapsulation:** Menerapkan pembatasan akses atribut menggunakan modifier private serta menyediakan method getter dan setter.
+2. **Inheritance:** Kelas Makanan dan Minuman mewarisi atribut serta method dari kelas MenuItem.
+3. **Abstraction:** Menggunakan kelas abstrak MenuItem dan method abstrak untuk mendefinisikan karakteristik umum objek menu.
+4. **Polymorphism:** Menerapkan overriding method pada kelas Makanan dan Minuman sehingga method yang diwariskan dapat memiliki implementasi berbeda.
+
+## 5. Teknologi yang Digunakan
+
+| Komponen | Teknologi |
+|---|---|
+| Bahasa Pemrograman | Java |
+| Antarmuka Pengguna | Java Swing |
+| Database | MySQL |
+| Database Connectivity | JDBC |
+| Database Server | XAMPP |
+| IDE | Visual Studio Code |
+| Java Development Kit | JDK |
+
+## 6. Persyaratan Sistem
+
+Untuk menjalankan aplikasi CoffeeKu, diperlukan:
+
+- Sistem operasi Windows atau sistem operasi lain yang mendukung Java.
+- Java Development Kit (JDK).
+- XAMPP atau MySQL Server.
+- Visual Studio Code atau IDE Java lainnya.
+- MySQL Connector/J.
+
+## 7. Struktur Folder Proyek
+
+```text
+CoffeeKu/
+│
+├── src/
+│   └── coffeeku/
+│       ├── Main.java
+│       ├── Dashboard.java
+│       ├── MenuItem.java
+│       ├── Makanan.java
+│       ├── Minuman.java
+│       ├── DetailPesanan.java
+│       ├── MenuManager.java
+│       ├── MenuDAO.java
+│       ├── TransaksiDAO.java
+│       ├── Koneksi.java
+│       └── images/
+│
+├── database/
+│   └── coffeeku_db.sql
+│
+├── docs/
+│   ├── Laporan_UAS_CoffeeKu.pdf
+│   └── Class_Diagram.png
+│
+├── lib/
+│   └── mysql-connector-j.jar
+│
+├── release/
+│   └── CoffeeKu.jar
+│
+└── README.md
+```
+
+*Catatan: Struktur folder dan nama file disesuaikan dengan isi repository final.*
+
+## 8. Cara Instalasi dan Menjalankan Aplikasi
+
+### A. Persiapan Database
+
+1. Instal dan jalankan XAMPP.
+2. Aktifkan Apache dan MySQL.
+3. Buka phpMyAdmin melalui browser.
+4. Buat database dengan nama `coffeeku_db`.
+5. Import file `coffeeku_db.sql` dari folder `database`.
+6. Pastikan database berhasil dibuat dan tabel telah tersedia.
+
+### B. Menjalankan Aplikasi melalui Source Code
+
+1. Clone atau unduh repository CoffeeKu dari GitHub.
+2. Buka folder proyek menggunakan Visual Studio Code.
+3. Pastikan JDK dan MySQL Connector/J telah dikonfigurasi.
+4. Periksa konfigurasi koneksi database pada file `Koneksi.java`.
+5. Pastikan MySQL aktif dan database `coffeeku_db` tersedia.
+6. Jalankan aplikasi melalui kelas `Dashboard.java`.
+
+## 9. Database
+
+Aplikasi CoffeeKu menggunakan MySQL dengan nama database `coffeeku_db`.
+
+Database digunakan untuk menyimpan dan mengelola data menu, stok, transaksi, serta detail transaksi. File SQL yang berisi struktur database dan data awal disediakan dalam folder `database`.
+
+## 10. Dokumentasi Proyek
+
+Dokumentasi proyek CoffeeKu meliputi:
+
+- Laporan akhir Ujian Akhir Semester.
+- Class Diagram aplikasi.
+- Source code program.
+- File database dan data awal.
+
+Dokumen pendukung dapat ditemukan pada folder `docs`, sedangkan source code dan database tersedia pada folder masing-masing.
+
+## 11. Tujuan Pengembangan
+
+Proyek CoffeeKu dikembangkan sebagai bentuk penerapan konsep Pemrograman Berorientasi Objek dalam membangun aplikasi desktop yang dapat membantu proses pengelolaan coffee shop secara terstruktur, efektif, dan terintegrasi dengan database.
+
+---
+
+**Dikembangkan oleh Kelompok CoffeeKu**  
+Program Studi Sistem Informasi  
+Fakultas Ilmu Komputer  
+Universitas Singaperbangsa Karawang  
+**2026**
