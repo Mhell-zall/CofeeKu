@@ -1,0 +1,2 @@
+Main-Class: coffeeku.Dashboard
+Class-Path: lib/mysql-connector-j-26.10.0.jar lib/itextpdf-5.5.13.3.jar
