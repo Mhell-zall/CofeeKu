@@ -103,7 +103,6 @@ CoffeeKu/
 └── README.md
 ```
 
-*Catatan: Struktur folder dan nama file disesuaikan dengan isi repository final.*
 
 ## 8. Cara Instalasi dan Menjalankan Aplikasi
 
